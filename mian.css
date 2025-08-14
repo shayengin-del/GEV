@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f4f4f4; /* צבע רקע אפור בהיר */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* מבטיח שהדף תופס את כל גובה המסך */
+    text-align: center;
+}
+
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    color: #ce0909;
+    font-size: 2em;
+    margin-bottom: 30px;
+    line-height: 1.4; /* מרווח בין השורות בכותרת */
+}
+
+.selection-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.selection-button {
+    width: 100%; /* הלחצנים תופסים את כל רוחב ה-container */
+    padding: 15px 25px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #fff; /* צבע טקסט לבן */
+    background-color: #007BFF; /* צבע רקע כחול */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.selection-button:hover {
+    background-color: #0056b3; /* צבע כחול כהה יותר במעבר עכבר */
+}

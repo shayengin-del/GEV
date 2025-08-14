@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    justify-content: center; /* ממקם את התוכן במרכז אופקית */
+    align-items: center;     /* ממקם את התוכן במרכז אנכית */
+    min-height: 100vh;       /* מבטיח שהגוף יתפוס את כל גובה המסך */
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    /* מרכז את האלמנטים שבתוך ה-container */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+/* שאר ה-CSS שלך נשאר ללא שינוי */
+.filter-controls {
+    margin-bottom: 20px;
+}
+
+.filter-controls select, .filter-controls input[type="date"], .filter-controls button {
+    padding: 8px;
+    margin-left: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: right;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+body {
+    display: flex;
+    flex-direction: column; /* מסדר את התוכן בעמודה */
+    justify-content: center; /* ממקם את התוכן במרכז אנכית */
+    align-items: center;     /* ממקם את התוכן במרכז אופקית */
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    background-color: #fff;
+    margin-bottom: 20px; /* מרווח מהלחצן שבתחתית */
+}
+
+.footer-button {
+    text-align: center;
+    margin-top: auto; /* דוחף את האלמנט לתחתית של ה-body */
+    margin-bottom: 20px;
+}
+
+.footer-button button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* שאר ה-CSS נשאר ללא שינוי */
+/* ...existing CSS... */

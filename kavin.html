@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בחירת נהגים, רכבים ונגלות</title>
+    <link rel="stylesheet" href="kavin.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>בחירת נתונים</h1>
+        
+        <div class="form-group">
+            <label for="date">בחר תאריך:</label>
+            <input type="date" id="date" class="form-control">
+        </div>
+        
+        <div class="main-content-row">
+            <div class="selection-group">
+                <h3>בחר נהג</h3>
+                <div class="selection-list driver-list">
+                    <button class="selection-button" data-value="דניאל">דניאל</button>
+                    <button class="selection-button" data-value="שלמה">שלמה</button>
+                    <button class="selection-button" data-value="שלומי">שלומי</button>
+                    <button class="selection-button" data-value="ויקטור">ויקטור</button>
+                    <button class="selection-button" data-value="יניב">יניב</button>
+                    <button class="selection-button" data-value="בועז">בועז</button>
+                    <button class="selection-button" data-value="מיכאל">מיכאל</button>
+                    <button class="selection-button" data-value="עודי">עודי</button>
+                    <button class="selection-button" data-value="לירן">לירן</button>
+                </div>
+            </div>
+
+            <div class="selection-group">
+                <h3>בחר רכב</h3>
+                <div class="selection-list car-list">
+                    <button class="selection-button" data-value="ג'מפי" data-license="89-492-74">ג'מפי (89-492-74)</button>
+                    <button class="selection-button" data-value="פוסו" data-license="137-97-002">פוסו (137-97-002)</button>
+                    <button class="selection-button" data-value="דאף" data-license="69-692-33">דאף (69-692-33)</button>
+                    <button class="selection-button" data-value="רנו" data-license="888-35-703">רנו (888-35-703)</button>
+                    <button class="selection-button" data-value="דוקאטו" data-license="434-69-503">דוקאטו (434-69-503)</button>
+                    <button class="selection-button" data-value="דוקאטו" data-license="857-59-701">דוקאטו (857-59-701)</button>
+                    <button class="selection-button" data-value="דוקאטו" data-value="454-08-802">דוקאטו (454-08-802)</button>
+                    <button class="selection-button" data-value="מאיר" data-license="766-41-301">מאיר (766-41-301)</button>
+                    <button class="selection-button" data-value="קובו" data-license="73-842-34">קובו (73-842-34)</button>
+                </div>
+            </div>
+
+            <div class="selection-group">
+                <h3>בחר סוג נגלה</h3>
+                <div class="selection-list round-list">
+                    <button class="selection-button" data-value="נגלה 1">נגלה 1</button>
+                    <button class="selection-button" data-value="נגלה 2">נגלה 2</button>
+                    <button class="selection-button" data-value="נגלה 3">נגלה 3</button>
+                    <button class="selection-button" data-value="צפון">צפון</button>
+                    <button class="selection-button" data-value="צפון ארוך">צפון ארוך</button>
+                </div>
+            </div>
+        </div>
+        
+        <p id="message" class="message"></p>
+
+       <div class="footer-button">
+        <a href="main.html"><button>חזור לדף הראשי</button></a>
+        </div>
+        
+       <div class="footer-button">
+        <a href="main.html"><button>המשך להזנת קו</button></a>
+        </div>
+        
+    </div>
+
+    <script src="kavin.js"></script>
+
+</body>
+</html>

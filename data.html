@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="data.css">
+    <title>סינון נתונים</title>
+</head> 
+<body>
+
+    <main class="container">
+        <h1>סינון נתונים לפי תאריך ושם</h1>
+
+        <div class="filter-controls">
+            <label for="filter-תאריך">תאריך:</label>
+            <input type="date" id="filter-תאריך">
+            
+            <label for="filter-נהג">שם נהג:</label>
+            <select id="filter-נהג">
+                <option value="">הכל</option>
+                <option value="דניאל">דניאל</option>
+                <option value="שלמה">שלמה</option>
+                <option value="שלומי">שלומי</option>
+                <option value="עוזי">עוזי</option>
+                <option value="יניב">יניב</option>
+                <option value="ויקטור">ויקטור</option>
+                <option value="בועז">בועז</option>
+            </select>
+            
+            <button id="filter-button">סנן</button>
+        </div>
+
+        <table id="data-table">
+            <thead>
+                <tr>
+                    <th>מס'</th>
+                    <th>תאריך</th>
+                    <th>שם נהג</th>
+                    <th>רכב</th>
+                    <th>לקוח</th>
+                    <th>ישוב</th>
+                    <th>מס' תעודה</th>
+                    <th>הערה</th>
+                    <th>שיוך לקוח</th>
+                    <th>מס' נגלה</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+            </tbody>
+        </table>
+    </main>
+    
+    <div class="footer-button">
+        <a href="main.html"><button>חזור לדף הראשי</button></a>
+    </div>
+
+    <script src="data.js"></script>
+
+</body>
+</html>
